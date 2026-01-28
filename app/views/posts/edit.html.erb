@@ -1,0 +1,10 @@
+<h1>Editar Post</h1>
+
+<% if @post.image.attached? %>
+  <div class="mb-3">
+    <p>Imagen actual:</p>
+    <%= image_tag url_for(@post.image), class: "img-thumbnail mb-2" %>
+  </div>
+<% end %>
+
+<%= render "form", post: @post %>
